@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="100%" height="44" role="img" aria-label="Terminal exit status 0">
+  <defs>
+    <style>
+      .blink { animation: bl 1s steps(2, start) infinite; }
+      .stream { animation: st 12s linear infinite; }
+      @keyframes bl { to { visibility: hidden; } }
+      @keyframes st { from { transform: translateX(0); } to { transform: translateX(-300px); } }
+    </style>
+  </defs>
+  <rect width="1200" height="44" rx="6" fill="#050806" />
+  <rect x="0.75" y="0.75" width="1198.5" height="42.5" rx="5.5" fill="none" stroke="#00FF41" stroke-opacity="0.25" stroke-width="1" />
+
+  <clipPath id="fclip"><rect width="1200" height="44" rx="6" /></clipPath>
+  <g clip-path="url(#fclip)" opacity="0.18">
+    <text x="20" y="27" fill="#00FF41" font-family="ui-monospace, monospace" font-size="11" letter-spacing="3" class="stream">
+      01001010 01000001 01010110 01000001 00100000 01010011 01010000 01010010 01001001 01001110 01000111 00100000 01010100 01010011 00100000 01000001 01001001 00100000 01001100 01001001 01001110 01010101 01011000
+    </text>
+  </g>
+
+  <text x="530" y="27" text-anchor="middle" fill="#00FF41" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">
+    rah@archlinux:~$ <tspan fill="#E2E8F0" font-weight="500">exit 0</tspan>
+  </text>
+  <rect x="626" y="14" width="9" height="16" fill="#00FF41" class="blink" />
+</svg>

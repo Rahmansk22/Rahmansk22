@@ -1,8 +1,12 @@
 <p align="center">
   <img
     alt="rah@archlinux:~$"
-    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=860&lines=rah%40archlinux%3A~%24+whoami+%E2%86%92+Shaik+Abdul+Rahman;rah%40archlinux%3A~%24+cat+%2Fetc%2Frole+%E2%86%92+Full-Stack%2C+Mobile+%26+AI+Engineer;rah%40archlinux%3A~%24+ping+hyderabad.in+%E2%86%92+64+bytes%3A+status%3Dopen_to_work"
+    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=23&pause=1000&color=00FF41&center=true&vCenter=true&width=880&lines=rah%40archlinux%3A~%24+whoami+%E2%86%92+Shaik+Abdul+Rahman;rah%40archlinux%3A~%24+cat+%2Fetc%2Frole+%E2%86%92+Full-Stack%2C+Mobile+%26+AI+Engineer;rah%40archlinux%3A~%24+./deploy.sh+--target%3Dproduction+%E2%86%92+200+OK;rah%40archlinux%3A~%24+ping+hyderabad.in+%E2%86%92+status%3Dopen_to_work"
   />
+</p>
+
+<p align="center">
+  <img width="100%" alt="Live system telemetry" src="./assets/telemetry-bar.svg" />
 </p>
 
 <p align="center">
@@ -133,8 +137,6 @@ ai_ml      = LLM Assistants, RAG Pipelines & Computer Vision (Python / PyTorch)
   />
 </p>
 
----
-
 <p align="center">
-  <code>rah@archlinux:~$ exit 0</code>
+  <img width="100%" alt="rah@archlinux:~$ exit 0" src="./assets/telemetry-footer.svg" />
 </p>
