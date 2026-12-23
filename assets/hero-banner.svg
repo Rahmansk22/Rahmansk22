@@ -1,101 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Shaik Abdul Rahman — Turning Wild Ideas Into Code">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="rah@archlinux: ~/portfolio — Shaik Abdul Rahman">
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060813" />
-      <stop offset="50%" stop-color="#0b1120" />
-      <stop offset="100%" stop-color="#090d1a" />
+    <linearGradient id="term-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030504" />
+      <stop offset="100%" stop-color="#07100a" />
     </linearGradient>
 
-    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7B2FF7" />
-      <stop offset="50%" stop-color="#3B82F6" />
-      <stop offset="100%" stop-color="#00F7FF" />
-    </linearGradient>
-
-    <radialGradient id="glow-left" cx="18%" cy="30%" r="45%">
-      <stop offset="0%" stop-color="#7B2FF7" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#7B2FF7" stop-opacity="0" />
+    <radialGradient id="crt-glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glow-right" cx="82%" cy="70%" r="45%">
-      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#00F7FF" stop-opacity="0" />
-    </radialGradient>
-
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.07)" stroke-width="1" />
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="rgba(0,255,65,0.04)" stroke-width="1" />
     </pattern>
 
     <style>
-      .pulse {
-        animation: pulseAnim 2.2s ease-in-out infinite;
-        transform-origin: center;
+      .blink {
+        animation: blinkAnim 1s steps(2, start) infinite;
       }
-      .float-slow {
-        animation: floatAnim 6s ease-in-out infinite;
+      .pulse-dot {
+        animation: pulseDot 2s ease-in-out infinite;
       }
-      .fade-up {
-        animation: fadeUp 0.9s ease-out forwards;
+      @keyframes blinkAnim {
+        to { visibility: hidden; }
       }
-      @keyframes pulseAnim {
+      @keyframes pulseDot {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.35; }
-      }
-      @keyframes floatAnim {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-6px); }
-      }
-      @keyframes fadeUp {
-        from { opacity: 0; transform: translateY(8px); }
-        to { opacity: 1; transform: translateY(0); }
       }
     </style>
   </defs>
 
-  <!-- Base Canvas -->
-  <rect width="1200" height="300" rx="18" fill="url(#bg-grad)" />
-  <rect width="1200" height="300" rx="18" fill="url(#grid)" />
-  <rect width="1200" height="300" rx="18" fill="url(#glow-left)" />
-  <rect width="1200" height="300" rx="18" fill="url(#glow-right)" />
+  <!-- Terminal Window -->
+  <rect width="1200" height="320" rx="12" fill="url(#term-bg)" />
+  <rect width="1200" height="320" rx="12" fill="url(#crt-glow)" />
+  <rect width="1200" height="320" rx="12" fill="url(#scanlines)" />
+  <rect x="1" y="1" width="1198" height="318" rx="11" fill="none" stroke="#00FF41" stroke-opacity="0.35" stroke-width="1.5" />
 
-  <!-- Subtle Outer Border -->
-  <rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="url(#accent-grad)" stroke-opacity="0.45" stroke-width="1.5" />
+  <!-- Window Title Bar -->
+  <path d="M 1 12 Q 1 1 12 1 L 1188 1 Q 1199 1 1199 12 L 1199 38 L 1 38 Z" fill="#0b140e" />
+  <line x1="1" y1="38" x2="1199" y2="38" stroke="#00FF41" stroke-opacity="0.22" stroke-width="1" />
 
-  <!-- Top Status Pill -->
-  <g transform="translate(475, 42)" class="fade-up">
-    <rect width="250" height="30" rx="15" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(0, 247, 255, 0.35)" stroke-width="1" />
-    <circle cx="22" cy="15" r="4.5" fill="#22C55E" class="pulse" />
-    <text x="36" y="19" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">OPEN TO OPPORTUNITIES</text>
-  </g>
+  <!-- Window Controls -->
+  <circle cx="24" cy="20" r="5.5" fill="#FF5F56" />
+  <circle cx="44" cy="20" r="5.5" fill="#FFBD2E" />
+  <circle cx="64" cy="20" r="5.5" fill="#27C93F" />
 
-  <!-- Main Title -->
-  <text x="600" y="138" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">
-    Shaik Abdul Rahman
+  <!-- Terminal Title -->
+  <text x="600" y="24" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.6">
+    rah@archlinux: ~/Rahmansk22 — zsh
   </text>
 
-  <!-- Gradient Underline Accent -->
-  <rect x="460" y="156" width="280" height="3" rx="1.5" fill="url(#accent-grad)" />
+  <!-- Status Badge Right -->
+  <circle cx="1058" cy="20" r="4" fill="#00FF41" class="pulse-dot" />
+  <text x="1070" y="24" fill="#00FF41" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">ONLINE // 200 OK</text>
 
-  <!-- Tagline -->
-  <text x="600" y="196" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="0.4">
-    Turning Wild Ideas Into Code  •  Full-Stack, Mobile &amp; AI Developer
-  </text>
+  <!-- Terminal Body -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <!-- Line 1: whoami -->
+    <text x="40" y="80" fill="#00FF41" font-size="15" font-weight="700">rah@archlinux</text>
+    <text x="162" y="80" fill="#64748B" font-size="15">:</text>
+    <text x="172" y="80" fill="#38BDF8" font-size="15" font-weight="700">~</text>
+    <text x="184" y="80" fill="#94A3B8" font-size="15">$</text>
+    <text x="202" y="80" fill="#E2E8F0" font-size="15">whoami --verbose</text>
 
-  <!-- Bottom Tech Pill Strip -->
-  <g transform="translate(270, 230)" class="float-slow">
-    <rect x="0" y="0" width="110" height="30" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)" />
-    <text x="55" y="19" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Java</text>
+    <!-- Big Name Output -->
+    <text x="40" y="136" fill="#F8FAFC" font-size="44" font-weight="800" letter-spacing="-0.5">
+      SHAIK ABDUL RAHMAN
+    </text>
 
-    <rect x="125" y="0" width="130" height="30" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)" />
-    <text x="190" y="19" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Spring Boot</text>
+    <!-- Role / Tagline -->
+    <text x="40" y="172" fill="#94A3B8" font-size="17" font-weight="500">
+      <tspan fill="#00FF41" font-weight="700">ROLE:</tspan> Full-Stack, Mobile &amp; AI Systems Engineer   <tspan fill="#334155">|</tspan>   <tspan fill="#00FF41" font-weight="700">LOC:</tspan> Hyderabad, IN
+    </text>
 
-    <rect x="270" y="0" width="125" height="30" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)" />
-    <text x="332" y="19" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">TypeScript</text>
+    <!-- Divider -->
+    <line x1="40" y1="194" x2="1160" y2="194" stroke="#00FF41" stroke-opacity="0.18" stroke-dasharray="4 4" />
 
-    <rect x="410" y="0" width="115" height="30" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)" />
-    <text x="467" y="19" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">React/Next</text>
+    <!-- Line 2: stack -->
+    <text x="40" y="226" fill="#00FF41" font-size="14" font-weight="700">[STACK]</text>
+    <text x="120" y="226" fill="#E2E8F0" font-size="14">Java  •  Spring Boot  •  TypeScript  •  React / Next.js  •  Python  •  Docker</text>
 
-    <rect x="540" y="0" width="120" height="30" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)" />
-    <text x="600" y="19" text-anchor="middle" fill="#00F7FF" font-family="ui-monospace, monospace" font-size="12" font-weight="600">AI / ML</text>
+    <!-- Line 3: motto -->
+    <text x="40" y="254" fill="#00FF41" font-size="14" font-weight="700">[MOTTO]</text>
+    <text x="120" y="254" fill="#94A3B8" font-size="14">Turning Wild Ideas Into Production Code.</text>
+
+    <!-- Active Prompt with Blinking Cursor -->
+    <text x="40" y="292" fill="#00FF41" font-size="15" font-weight="700">rah@archlinux</text>
+    <text x="162" y="292" fill="#64748B" font-size="15">:</text>
+    <text x="172" y="292" fill="#38BDF8" font-size="15" font-weight="700">~</text>
+    <text x="184" y="292" fill="#94A3B8" font-size="15">$</text>
+    <text x="202" y="292" fill="#E2E8F0" font-size="15">./explore_repos.sh</text>
+    <rect x="372" y="278" width="10" height="17" fill="#00FF41" class="blink" />
   </g>
 </svg>
