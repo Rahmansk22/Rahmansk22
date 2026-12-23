@@ -2,7 +2,7 @@
   <img
     width="100%"
     alt="Shaik Abdul Rahman — Turning Wild Ideas Into Code"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:7B2FF7,100:00F7FF&height=220&section=header&text=Shaik%20Abdul%20Rahman&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Turning%20Wild%20Ideas%20Into%20Code%20%E2%80%A2%20Full-Stack%2C%20Mobile%20%26%20AI%20Developer&descSize=17&descAlignY=58&animation=fadeIn"
+    src="./assets/hero-banner.svg"
   />
 </p>
 
@@ -28,7 +28,7 @@
 
 ---
 
-## ⚡ About Me
+## About Me
 
 ```yaml
 developer:
@@ -42,12 +42,12 @@ developer:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">⚙️ Languages & Backend</h3>
+      <h3 align="center">Languages & Backend</h3>
       <p align="center">
         <img alt="Languages" src="https://skillicons.dev/icons?i=java,ts,js,python,cpp" />
       </p>
@@ -56,7 +56,7 @@ developer:
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🎨 Frontend & Mobile</h3>
+      <h3 align="center">Frontend & Mobile</h3>
       <p align="center">
         <img alt="Frontend Frameworks" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,vite,android" />
       </p>
@@ -64,13 +64,13 @@ developer:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🗄️ Databases & Caching</h3>
+      <h3 align="center">Databases & Caching</h3>
       <p align="center">
         <img alt="Databases" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,firebase" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">☁️ Cloud, DevOps & AI</h3>
+      <h3 align="center">Cloud, DevOps & AI</h3>
       <p align="center">
         <img alt="Cloud and DevOps" src="https://skillicons.dev/icons?i=docker,aws,gcp,azure,githubactions,vercel" />
       </p>
@@ -83,7 +83,7 @@ developer:
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Stack | Overview | Links |
 | :--- | :--- | :--- | :--- |
@@ -96,7 +96,7 @@ developer:
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <table align="center" width="100%">
   <tr>
@@ -119,9 +119,8 @@ developer:
 
 <p align="center">
   <img
-    width="100%"
-    alt="GitHub contribution activity graph"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=RahmanSk22&theme=tokyo-night&area=true&hide_border=true"
+    alt="GitHub Streak Stats"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Rahmansk22&theme=tokyonight&hide_border=true"
   />
 </p>
 
