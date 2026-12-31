@@ -1,95 +1,146 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="GitHub Telemetry and Language Distribution">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Futuristic GitHub Telemetry HUD">
   <defs>
-    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#1A1B27" />
+    <linearGradient id="hud-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#070B18" />
     </linearGradient>
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7B2FF7" />
+      <stop offset="50%" stop-color="#38BDF8" />
       <stop offset="100%" stop-color="#00F7FF" />
     </linearGradient>
+
+    <linearGradient id="wave-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#00F7FF" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#7B2FF7" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#050814" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="hud-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-opacity="0.35" stroke-width="0.8" />
+    </pattern>
+
+    <style>
+      .beam { stroke-dasharray: 240 2760; animation: beamRun 5.5s linear infinite; }
+      .spin-cw { transform-origin: 155px 150px; animation: spinCW 14s linear infinite; }
+      .spin-ccw { transform-origin: 155px 150px; animation: spinCCW 10s linear infinite; }
+      .pulse { animation: pulseGlow 2s ease-in-out infinite; }
+      .dash-flow { stroke-dasharray: 10 6; animation: flow 1.8s linear infinite; }
+      .scan-v { animation: scanV 4s ease-in-out infinite alternate; }
+      @keyframes beamRun { from { stroke-dashoffset: 3000; } to { stroke-dashoffset: 0; } }
+      @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes pulseGlow { 0%,100%{opacity:1} 50%{opacity:0.35} }
+      @keyframes flow { to { stroke-dashoffset: -32; } }
+      @keyframes scanV { from { transform: translateY(0px); } to { transform: translateY(110px); } }
+    </style>
   </defs>
 
-  <!-- Left Card: Repository KPIs -->
-  <g transform="translate(0, 0)">
-    <rect width="584" height="240" rx="16" fill="url(#card-bg)" stroke="#292E42" stroke-width="1.5" />
-    <rect x="28" y="0" width="160" height="3" rx="1.5" fill="url(#accent-line)" />
+  <!-- Outer HUD Frame -->
+  <rect width="1200" height="280" rx="18" fill="url(#hud-bg)" />
+  <rect width="1200" height="280" rx="18" fill="url(#hud-grid)" />
+  <rect x="1" y="1" width="1198" height="278" rx="17" fill="none" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="1" y="1" width="1198" height="278" rx="17" fill="none" stroke="url(#neon)" stroke-width="2" class="beam" />
 
-    <text x="28" y="38" fill="#00F7FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">GITHUB TELEMETRY</text>
-    <text x="28" y="62" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">Engineering Snapshot</text>
+  <!-- Top HUD Header Bar -->
+  <circle cx="32" cy="28" r="4.5" fill="#00F7FF" class="pulse" />
+  <text x="46" y="32" fill="#00F7FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+    NEURAL TELEMETRY // GITHUB_CORE
+  </text>
+  <text x="1168" y="32" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1">
+    NODE: RAHMANSK22  •  STATUS: ACTIVE
+  </text>
+  <line x1="28" y1="46" x2="1172" y2="46" stroke="#1E293B" stroke-width="1" />
 
-    <!-- 2x2 Mini KPI Grid -->
-    <g transform="translate(28, 84)">
-      <rect x="0" y="0" width="254" height="60" rx="10" fill="#0B1120" stroke="#1E293B" />
-      <text x="16" y="24" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">PUBLIC REPOSITORIES</text>
-      <text x="16" y="47" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">29</text>
+  <!-- LEFT: Holographic Orbital Language Core -->
+  <circle cx="155" cy="150" r="88" fill="url(#core-glow)" />
+  <!-- Outer rotating ring -->
+  <circle cx="155" cy="150" r="78" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="18 8 4 8" class="spin-cw" />
+  <!-- Inner counter-rotating ring -->
+  <circle cx="155" cy="150" r="56" fill="none" stroke="#7B2FF7" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="40 16" class="spin-ccw" />
+  <!-- Data arcs -->
+  <circle cx="155" cy="150" r="67" fill="none" stroke="#00F7FF" stroke-width="4" stroke-dasharray="122 300" stroke-linecap="round" />
+  <circle cx="155" cy="150" r="67" fill="none" stroke="#A855F7" stroke-width="4" stroke-dasharray="88 334" stroke-dashoffset="-132" stroke-linecap="round" />
+  <circle cx="155" cy="150" r="67" fill="none" stroke="#F7DF1E" stroke-width="4" stroke-dasharray="58 364" stroke-dashoffset="-230" stroke-linecap="round" />
 
-      <rect x="274" y="0" width="254" height="60" rx="10" fill="#0B1120" stroke="#1E293B" />
-      <text x="290" y="24" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">TOTAL STARS</text>
-      <text x="290" y="47" fill="#00F7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">29</text>
+  <!-- Center Core Readout -->
+  <text x="155" y="145" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="800">29</text>
+  <text x="155" y="164" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.2">REPOS</text>
 
-      <rect x="0" y="74" width="254" height="60" rx="10" fill="#0B1120" stroke="#1E293B" />
-      <text x="16" y="98" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">LIVE DEPLOYMENTS</text>
-      <text x="16" y="121" fill="#A78BFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">6+ Apps</text>
+  <!-- Language Matrix beside Orbital -->
+  <g transform="translate(275, 78)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    <text x="0" y="10" fill="#94A3B8" font-size="10.5" font-weight="700" letter-spacing="1">STACK_WEIGHTS</text>
 
-      <rect x="274" y="74" width="254" height="60" rx="10" fill="#0B1120" stroke="#1E293B" />
-      <text x="290" y="98" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">DSA &amp; LEETCODE</text>
-      <text x="290" y="121" fill="#34D399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">250+ Solved</text>
-    </g>
+    <rect x="0" y="24" width="210" height="22" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <rect x="0" y="24" width="62" height="22" rx="5" fill="#3178C6" fill-opacity="0.35" />
+    <text x="10" y="39" fill="#E2E8F0" font-weight="600">TypeScript</text>
+    <text x="200" y="39" text-anchor="end" fill="#38BDF8" font-weight="700">29.2%</text>
+
+    <rect x="0" y="54" width="210" height="22" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <rect x="0" y="54" width="52" height="22" rx="5" fill="#F7DF1E" fill-opacity="0.28" />
+    <text x="10" y="69" fill="#E2E8F0" font-weight="600">JavaScript</text>
+    <text x="200" y="69" text-anchor="end" fill="#F7DF1E" font-weight="700">25.0%</text>
+
+    <rect x="0" y="84" width="210" height="22" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <rect x="0" y="84" width="32" height="22" rx="5" fill="#00F7FF" fill-opacity="0.3" />
+    <text x="10" y="99" fill="#E2E8F0" font-weight="600">Python / AI</text>
+    <text x="200" y="99" text-anchor="end" fill="#00F7FF" font-weight="700">20.8%</text>
+
+    <rect x="0" y="114" width="210" height="22" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <rect x="0" y="114" width="26" height="22" rx="5" fill="#F97316" fill-opacity="0.35" />
+    <text x="10" y="129" fill="#E2E8F0" font-weight="600">Java / Spring</text>
+    <text x="200" y="129" text-anchor="end" fill="#FB923C" font-weight="700">8.3%</text>
+
+    <rect x="0" y="144" width="210" height="22" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <rect x="0" y="144" width="36" height="22" rx="5" fill="#34D399" fill-opacity="0.3" />
+    <text x="10" y="159" fill="#E2E8F0" font-weight="600">Web / C#</text>
+    <text x="200" y="159" text-anchor="end" fill="#34D399" font-weight="700">16.7%</text>
   </g>
 
-  <!-- Right Card: Modern Segmented Language Bar -->
-  <g transform="translate(616, 0)">
-    <rect width="584" height="240" rx="16" fill="url(#card-bg)" stroke="#292E42" stroke-width="1.5" />
-    <rect x="28" y="0" width="160" height="3" rx="1.5" fill="url(#accent-line)" />
+  <!-- Vertical Divider -->
+  <line x1="520" y1="64" x2="520" y2="256" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4" />
 
-    <text x="28" y="38" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">CODEBASE DISTRIBUTION</text>
-    <text x="28" y="62" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">Primary Languages</text>
+  <!-- RIGHT: Futuristic Signal & Velocity Console -->
+  <g transform="translate(550, 72)">
+    <text x="0" y="16" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">SHIPPING_VELOCITY // LIVE SIGNAL</text>
 
-    <!-- Segmented Progress Bar (width 528) -->
-    <g transform="translate(28, 86)">
-      <rect x="0" y="0" width="528" height="14" rx="7" fill="#0B1120" />
-      <!-- TypeScript 29% = 154 -->
-      <rect x="0" y="0" width="150" height="14" rx="7" fill="#3178C6" />
-      <!-- JavaScript 25% = 132 -->
-      <rect x="154" y="0" width="128" height="14" rx="4" fill="#F7DF1E" />
-      <!-- Python 13% = 68 -->
-      <rect x="286" y="0" width="64" height="14" rx="4" fill="#00F7FF" />
-      <!-- Java 8% = 44 -->
-      <rect x="354" y="0" width="42" height="14" rx="4" fill="#F97316" />
-      <!-- AI / Jupyter 8% = 44 -->
-      <rect x="400" y="0" width="42" height="14" rx="4" fill="#A855F7" />
-      <!-- HTML/CSS/C# 17% = 82 -->
-      <rect x="446" y="0" width="82" height="14" rx="7" fill="#34D399" />
-    </g>
+    <!-- Waveform Viewport -->
+    <rect x="0" y="28" width="618" height="114" rx="10" fill="#060A17" stroke="#1E293B" />
+    <line x1="16" y1="66" x2="602" y2="66" stroke="#1E293B" stroke-opacity="0.5" stroke-dasharray="3 5" />
+    <line x1="16" y1="104" x2="602" y2="104" stroke="#1E293B" stroke-opacity="0.5" stroke-dasharray="3 5" />
 
-    <!-- Clean 2-Column Legend -->
-    <g transform="translate(28, 126)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">
-      <!-- Col 1 -->
-      <circle cx="8" cy="8" r="5" fill="#3178C6" />
-      <text x="22" y="13" fill="#E2E8F0" font-weight="600">TypeScript</text>
-      <text x="220" y="13" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">29.2%</text>
+    <!-- Horizontal scan line inside viewport -->
+    <line x1="12" y1="30" x2="606" y2="30" stroke="#00F7FF" stroke-opacity="0.25" stroke-width="1" class="scan-v" />
 
-      <circle cx="8" cy="40" r="5" fill="#F7DF1E" />
-      <text x="22" y="45" fill="#E2E8F0" font-weight="600">JavaScript</text>
-      <text x="220" y="45" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">25.0%</text>
+    <!-- Area + Glowing Curve -->
+    <path d="M 18 122 C 68 122, 92 78, 138 82 C 184 86, 206 46, 258 54 C 310 62, 336 96, 384 72 C 432 48, 468 38, 516 56 C 554 70, 576 42, 600 44 L 600 132 L 18 132 Z" fill="url(#wave-fill)" />
+    <path d="M 18 122 C 68 122, 92 78, 138 82 C 184 86, 206 46, 258 54 C 310 62, 336 96, 384 72 C 432 48, 468 38, 516 56 C 554 70, 576 42, 600 44" fill="none" stroke="url(#neon)" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 18 122 C 68 122, 92 78, 138 82 C 184 86, 206 46, 258 54 C 310 62, 336 96, 384 72 C 432 48, 468 38, 516 56 C 554 70, 576 42, 600 44" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.2" class="dash-flow" />
 
-      <circle cx="8" cy="72" r="5" fill="#00F7FF" />
-      <text x="22" y="77" fill="#E2E8F0" font-weight="600">Python</text>
-      <text x="220" y="77" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">12.5%</text>
+    <!-- Live Node Dot -->
+    <circle cx="600" cy="44" r="5" fill="#00F7FF" class="pulse" />
+    <circle cx="600" cy="44" r="9" fill="none" stroke="#00F7FF" stroke-opacity="0.45" class="pulse" />
 
-      <!-- Col 2 -->
-      <circle cx="288" cy="8" r="5" fill="#F97316" />
-      <text x="302" y="13" fill="#E2E8F0" font-weight="600">Java</text>
-      <text x="520" y="13" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">8.3%</text>
+    <!-- Bottom 3 Futuristic Metric Modules -->
+    <g transform="translate(0, 154)">
+      <rect x="0" y="0" width="196" height="44" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="14" y="18" fill="#64748B" font-family="ui-monospace, monospace" font-size="10" font-weight="700">STARS_EARNED</text>
+      <text x="14" y="36" fill="#00F7FF" font-family="ui-monospace, monospace" font-size="15" font-weight="700">29 ★</text>
 
-      <circle cx="288" cy="40" r="5" fill="#A855F7" />
-      <text x="302" y="45" fill="#E2E8F0" font-weight="600">AI / Jupyter</text>
-      <text x="520" y="45" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">8.3%</text>
+      <rect x="211" y="0" width="196" height="44" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="225" y="18" fill="#64748B" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PROD_DEPLOYED</text>
+      <text x="225" y="36" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="15" font-weight="700">6+ APPS</text>
 
-      <circle cx="288" cy="72" r="5" fill="#34D399" />
-      <text x="302" y="77" fill="#E2E8F0" font-weight="600">HTML / CSS / C#</text>
-      <text x="520" y="77" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">16.7%</text>
+      <rect x="422" y="0" width="196" height="44" rx="8" fill="#0F172A" stroke="#1E293B" />
+      <text x="436" y="18" fill="#64748B" font-family="ui-monospace, monospace" font-size="10" font-weight="700">ALGO_SOLVED</text>
+      <text x="436" y="36" fill="#34D399" font-family="ui-monospace, monospace" font-size="15" font-weight="700">250+ LC</text>
     </g>
   </g>
 </svg>
