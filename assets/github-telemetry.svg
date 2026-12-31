@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="GitHub Telemetry and Language Distribution">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1A1B27" />
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B2FF7" />
+      <stop offset="100%" stop-color="#00F7FF" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left Card: Repository KPIs -->
+  <g transform="translate(0, 0)">
+    <rect width="584" height="240" rx="16" fill="url(#card-bg)" stroke="#292E42" stroke-width="1.5" />
+    <rect x="28" y="0" width="160" height="3" rx="1.5" fill="url(#accent-line)" />
+
+    <text x="28" y="38" fill="#00F7FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">GITHUB TELEMETRY</text>
+    <text x="28" y="62" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">Engineering Snapshot</text>
+
+    <!-- 2x2 Mini KPI Grid -->
+    <g transform="translate(28, 84)">
+      <rect x="0" y="0" width="254" height="60" rx="10" fill="#0B1120" stroke="#1E293B" />
+      <text x="16" y="24" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">PUBLIC REPOSITORIES</text>
+      <text x="16" y="47" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">29</text>
+
+      <rect x="274" y="0" width="254" height="60" rx="10" fill="#0B1120" stroke="#1E293B" />
+      <text x="290" y="24" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">TOTAL STARS</text>
+      <text x="290" y="47" fill="#00F7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">29</text>
+
+      <rect x="0" y="74" width="254" height="60" rx="10" fill="#0B1120" stroke="#1E293B" />
+      <text x="16" y="98" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">LIVE DEPLOYMENTS</text>
+      <text x="16" y="121" fill="#A78BFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">6+ Apps</text>
+
+      <rect x="274" y="74" width="254" height="60" rx="10" fill="#0B1120" stroke="#1E293B" />
+      <text x="290" y="98" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">DSA &amp; LEETCODE</text>
+      <text x="290" y="121" fill="#34D399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">250+ Solved</text>
+    </g>
+  </g>
+
+  <!-- Right Card: Modern Segmented Language Bar -->
+  <g transform="translate(616, 0)">
+    <rect width="584" height="240" rx="16" fill="url(#card-bg)" stroke="#292E42" stroke-width="1.5" />
+    <rect x="28" y="0" width="160" height="3" rx="1.5" fill="url(#accent-line)" />
+
+    <text x="28" y="38" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">CODEBASE DISTRIBUTION</text>
+    <text x="28" y="62" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">Primary Languages</text>
+
+    <!-- Segmented Progress Bar (width 528) -->
+    <g transform="translate(28, 86)">
+      <rect x="0" y="0" width="528" height="14" rx="7" fill="#0B1120" />
+      <!-- TypeScript 29% = 154 -->
+      <rect x="0" y="0" width="150" height="14" rx="7" fill="#3178C6" />
+      <!-- JavaScript 25% = 132 -->
+      <rect x="154" y="0" width="128" height="14" rx="4" fill="#F7DF1E" />
+      <!-- Python 13% = 68 -->
+      <rect x="286" y="0" width="64" height="14" rx="4" fill="#00F7FF" />
+      <!-- Java 8% = 44 -->
+      <rect x="354" y="0" width="42" height="14" rx="4" fill="#F97316" />
+      <!-- AI / Jupyter 8% = 44 -->
+      <rect x="400" y="0" width="42" height="14" rx="4" fill="#A855F7" />
+      <!-- HTML/CSS/C# 17% = 82 -->
+      <rect x="446" y="0" width="82" height="14" rx="7" fill="#34D399" />
+    </g>
+
+    <!-- Clean 2-Column Legend -->
+    <g transform="translate(28, 126)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">
+      <!-- Col 1 -->
+      <circle cx="8" cy="8" r="5" fill="#3178C6" />
+      <text x="22" y="13" fill="#E2E8F0" font-weight="600">TypeScript</text>
+      <text x="220" y="13" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">29.2%</text>
+
+      <circle cx="8" cy="40" r="5" fill="#F7DF1E" />
+      <text x="22" y="45" fill="#E2E8F0" font-weight="600">JavaScript</text>
+      <text x="220" y="45" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">25.0%</text>
+
+      <circle cx="8" cy="72" r="5" fill="#00F7FF" />
+      <text x="22" y="77" fill="#E2E8F0" font-weight="600">Python</text>
+      <text x="220" y="77" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">12.5%</text>
+
+      <!-- Col 2 -->
+      <circle cx="288" cy="8" r="5" fill="#F97316" />
+      <text x="302" y="13" fill="#E2E8F0" font-weight="600">Java</text>
+      <text x="520" y="13" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">8.3%</text>
+
+      <circle cx="288" cy="40" r="5" fill="#A855F7" />
+      <text x="302" y="45" fill="#E2E8F0" font-weight="600">AI / Jupyter</text>
+      <text x="520" y="45" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">8.3%</text>
+
+      <circle cx="288" cy="72" r="5" fill="#34D399" />
+      <text x="302" y="77" fill="#E2E8F0" font-weight="600">HTML / CSS / C#</text>
+      <text x="520" y="77" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5">16.7%</text>
+    </g>
+  </g>
+</svg>

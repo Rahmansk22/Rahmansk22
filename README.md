@@ -113,29 +113,18 @@ developer:
 
 ### GitHub Analytics
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RahmanSk22&theme=tokyonight" />
-    </td>
-    <td width="50%" align="center">
-      <img alt="Most commit language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RahmanSk22&theme=tokyonight" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RahmanSk22&theme=tokyonight" />
-    </td>
-    <td width="50%" align="center">
-      <img alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RahmanSk22&theme=tokyonight&utcOffset=5.5" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img
+    width="100%"
+    alt="GitHub Telemetry and Language Distribution"
+    src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/github-telemetry.svg"
+  />
+</p>
 
 <p align="center">
   <img
     alt="GitHub Streak Stats"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Rahmansk22&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com/?user=Rahmansk22&theme=tokyonight&hide_border=true"
   />
 </p>
 
