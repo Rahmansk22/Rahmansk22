@@ -8,8 +8,8 @@
 
 <p align="center">
   <img
-    alt="Animated developer roles"
-    src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&weight=600&size=21&pause=1200&color=00F7FF&center=true&vCenter=true&width=800&lines=Full-Stack%2C+Mobile+%26+AI+Systems+Engineer;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+Python;Building+Production-Ready+Web+%26+AI+Products;Hyderabad%2C+India+%E2%80%A2+SAB+Digital+Technologies"
+    alt="Full-Stack, Mobile & AI Systems Engineer"
+    src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&weight=600&size=21&pause=1200&color=00F7FF&center=true&vCenter=true&width=780&lines=Full-Stack%2C+Mobile+%26+AI+Systems+Engineer;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+Python;Building+Production-Ready+Web+%26+AI+Products;Hyderabad%2C+India+%E2%80%A2+SAB+Digital+Technologies"
   />
 </p>
 
@@ -30,24 +30,19 @@
 
 ### About Me
 
-<table width="100%">
+<table>
   <tr>
     <td valign="middle">
-
-```yaml
-developer:
-  name: Shaik Abdul Rahman
-  role: Web & App Developer @ SAB Digital Technologies
-  location: Hyderabad, India
-  education: B.Tech CSE (AI & ML)
-  core_stack: [Java, Spring Boot, TypeScript, React, Next.js, Python]
-  focus: Scalable APIs, Full-Stack Products & AI Applications
-```
-
-</td>
-    <td width="210" align="center" valign="middle">
+      <p>
+        I'm <b>Shaik Abdul Rahman</b>, a <b>Web &amp; App Developer</b> at <b>SAB Digital Technologies</b> in Hyderabad, India, and a <b>B.Tech CSE (AI &amp; ML)</b> graduate.
+      </p>
+      <p>
+        I design and ship scalable backend APIs with <b>Java &amp; Spring Boot</b>, type-safe web and mobile applications with <b>TypeScript, React &amp; Next.js</b>, and applied AI products with <b>Python &amp; PyTorch</b>.
+      </p>
+    </td>
+    <td width="190" align="center" valign="middle">
       <img
-        width="190"
+        width="170"
         alt="Shaik Abdul Rahman"
         src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/portrait.jpg"
       />
@@ -60,83 +55,24 @@ developer:
 ### Tech Stack
 
 <p align="center">
-  <img
-    width="100%"
-    alt="Tech Stack Neural Matrix"
-    src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/tech-matrix.svg"
-  />
+  <img alt="Languages and Backend" src="https://skillicons.dev/icons?i=java,spring,ts,js,python,nodejs,nestjs,fastapi,django" />
+</p>
+<p align="center">
+  <img alt="Frontend, Databases and Cloud" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,mysql,mongodb,redis,docker,aws,pytorch" />
 </p>
 
 ---
 
 ### Featured Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p><b>01 // DEVX</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
-      <p>No-code AI full-stack app builder with automated codegen &amp; deployment.</p>
-      <p><code>TypeScript</code> <code>Next.js</code> <code>AI</code></p>
-      <p>
-        <a href="https://dev-x-ai.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
-        <a href="https://github.com/Rahmansk22/Dev-X"><img alt="App Repo" src="https://img.shields.io/badge/APP_REPO-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-        <a href="https://github.com/Rahmansk22/devx-website"><img alt="Web Repo" src="https://img.shields.io/badge/WEB_REPO-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>02 // DRAGON GPT</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
-      <p>Streaming LLM chat &amp; image generation platform with multi-user sessions.</p>
-      <p><code>TypeScript</code> <code>LLM</code> <code>Streaming</code></p>
-      <p>
-        <a href="https://dragongpt.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
-        <a href="https://github.com/Rahmansk22/dragonai-frontend"><img alt="Frontend" src="https://img.shields.io/badge/FRONTEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-        <a href="https://github.com/Rahmansk22/dragonai-backend"><img alt="Backend" src="https://img.shields.io/badge/BACKEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><b>03 // AURA CART</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
-      <p>Full-stack e-commerce architecture with decoupled Java API &amp; TypeScript UI.</p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>TypeScript</code></p>
-      <p>
-        <a href="https://aura-cart.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
-        <a href="https://github.com/Rahmansk22/Ecom-Frontend"><img alt="Frontend" src="https://img.shields.io/badge/FRONTEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-        <a href="https://github.com/Rahmansk22/Ecom-backend"><img alt="Backend" src="https://img.shields.io/badge/BACKEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>04 // COLLEGE CHATBOT</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
-      <p>NLP-powered campus assistant for real-time student &amp; academic queries.</p>
-      <p><code>Python</code> <code>NLP</code> <code>AI</code></p>
-      <p>
-        <a href="https://college-chat-bot-phi.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
-        <a href="https://github.com/Rahmansk22/College-ChatBot"><img alt="Source" src="https://img.shields.io/badge/SOURCE-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><b>05 // WEXO FULLSTACK</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
-      <p>End-to-end TypeScript SaaS web application built for modern workflows.</p>
-      <p><code>TypeScript</code> <code>Full-Stack</code> <code>SaaS</code></p>
-      <p>
-        <a href="https://wexo-fullstack.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
-        <a href="https://github.com/Rahmansk22/wexo-fullstack"><img alt="Source" src="https://img.shields.io/badge/SOURCE-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>06 // REAL-TIME CHAT</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
-      <p>Low-latency WebSocket messaging platform with separate client &amp; server.</p>
-      <p><code>JavaScript</code> <code>WebSockets</code> <code>Node.js</code></p>
-      <p>
-        <a href="https://chat-frontend-eosin-six.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
-        <a href="https://github.com/Rahmansk22/chat-frontend"><img alt="Frontend" src="https://img.shields.io/badge/FRONTEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-        <a href="https://github.com/Rahmansk22/chat-backend"><img alt="Backend" src="https://img.shields.io/badge/BACKEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
+| Project | Overview | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **DEVX** | No-code AI full-stack app builder | `TypeScript` `Next.js` `AI` | [Live](https://dev-x-ai.vercel.app/) · [App](https://github.com/Rahmansk22/Dev-X) · [Web](https://github.com/Rahmansk22/devx-website) |
+| **Dragon GPT** | Streaming LLM chat &amp; image generation | `TypeScript` `LLM` | [Live](https://dragongpt.vercel.app/) · [FE](https://github.com/Rahmansk22/dragonai-frontend) · [BE](https://github.com/Rahmansk22/dragonai-backend) |
+| **Aura Cart** | Full-stack e-commerce platform | `Java` `Spring Boot` `TypeScript` | [Live](https://aura-cart.vercel.app/) · [FE](https://github.com/Rahmansk22/Ecom-Frontend) · [BE](https://github.com/Rahmansk22/Ecom-backend) |
+| **College Chatbot** | NLP-powered campus assistant | `Python` `NLP` | [Live](https://college-chat-bot-phi.vercel.app) · [Code](https://github.com/Rahmansk22/College-ChatBot) |
+| **Wexo Fullstack** | End-to-end SaaS web application | `TypeScript` `SaaS` | [Live](https://wexo-fullstack.vercel.app) · [Code](https://github.com/Rahmansk22/wexo-fullstack) |
+| **Real-Time Chat** | Low-latency WebSocket messaging app | `JavaScript` `WebSockets` | [Live](https://chat-frontend-eosin-six.vercel.app) · [FE](https://github.com/Rahmansk22/chat-frontend) · [BE](https://github.com/Rahmansk22/chat-backend) |
 
 ---
 
@@ -145,7 +81,7 @@ developer:
 <p align="center">
   <img
     width="100%"
-    alt="GitHub Telemetry and Language Distribution"
+    alt="GitHub Neural Telemetry HUD"
     src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/neural-hud.svg"
   />
 </p>
@@ -154,13 +90,6 @@ developer:
   <img
     alt="GitHub Streak Stats"
     src="https://streak-stats.demolab.com/?user=Rahmansk22&theme=tokyonight&hide_border=true"
-  />
-</p>
-
-<p align="center">
-  <img
-    alt="Developer quote"
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
   />
 </p>
 
