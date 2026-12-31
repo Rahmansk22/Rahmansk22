@@ -30,25 +30,18 @@
 
 ### About Me
 
-<table>
-  <tr>
-    <td valign="middle">
-      <p>
-        I'm <b>Shaik Abdul Rahman</b>, a <b>Web &amp; App Developer</b> at <b>SAB Digital Technologies</b> in Hyderabad, India, and a <b>B.Tech CSE (AI &amp; ML)</b> graduate.
-      </p>
-      <p>
-        I design and ship scalable backend APIs with <b>Java &amp; Spring Boot</b>, type-safe web and mobile applications with <b>TypeScript, React &amp; Next.js</b>, and applied AI products with <b>Python &amp; PyTorch</b>.
-      </p>
-    </td>
-    <td width="190" align="center" valign="middle">
-      <img
-        width="170"
-        alt="Shaik Abdul Rahman"
-        src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/portrait.jpg"
-      />
-    </td>
-  </tr>
-</table>
+<img
+  align="right"
+  width="165"
+  alt="Shaik Abdul Rahman"
+  src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/portrait.jpg"
+/>
+
+I'm **Shaik Abdul Rahman**, a **Web & App Developer** at **SAB Digital Technologies** in Hyderabad, India, and a **B.Tech CSE (AI & ML)** graduate.
+
+I design and ship scalable backend APIs with **Java & Spring Boot**, type-safe web and mobile applications with **TypeScript, React & Next.js**, and applied AI products with **Python & PyTorch**.
+
+<br clear="right" />
 
 ---
 
@@ -58,7 +51,7 @@
   <img alt="Languages and Backend" src="https://skillicons.dev/icons?i=java,spring,ts,js,python,nodejs,nestjs,fastapi,django" />
 </p>
 <p align="center">
-  <img alt="Frontend, Databases and Cloud" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,mysql,mongodb,redis,docker,aws,pytorch" />
+  <img alt="Frontend, Databases and Cloud" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,mysql,mongodb,redis,docker,aws" />
 </p>
 
 ---
