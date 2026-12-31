@@ -52,7 +52,7 @@ I design and ship scalable backend APIs with **Java & Spring Boot**, type-safe w
 | **Languages** | <img alt="Languages" height="36" src="https://skillicons.dev/icons?i=java,ts,js,python,cpp" /> |
 | **Backend** | <img alt="Backend" height="36" src="https://skillicons.dev/icons?i=spring,nodejs,express,nestjs,fastapi,django" /> |
 | **Frontend** | <img alt="Frontend" height="36" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,vite" /> |
-| **Mobile** <br/> <sub>React Native · Expo · Flutter · Kotlin · Android</sub> | <img alt="Mobile" height="36" src="https://skillicons.dev/icons?i=react,flutter,kotlin,dart,androidstudio,firebase" /> |
+| **Mobile** | <img alt="Mobile" height="36" src="https://skillicons.dev/icons?i=react,flutter,kotlin,dart,androidstudio,firebase" /> |
 | **Data &amp; Cloud** | <img alt="Data and Cloud" height="36" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,aws" /> |
 | **AI / ML** | <img alt="AI and ML" height="36" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" /> |
 
