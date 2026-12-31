@@ -59,55 +59,84 @@ developer:
 
 ### Tech Stack
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center"><b>Languages &amp; Backend</b></p>
-      <p align="center">
-        <img alt="Languages" src="https://skillicons.dev/icons?i=java,ts,js,python,cpp" />
-      </p>
-      <p align="center">
-        <img alt="Backend Frameworks" src="https://skillicons.dev/icons?i=spring,nodejs,express,nestjs,fastapi,django" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center"><b>Frontend &amp; Mobile</b></p>
-      <p align="center">
-        <img alt="Frontend Frameworks" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,vite,android" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center"><b>Databases &amp; Caching</b></p>
-      <p align="center">
-        <img alt="Databases" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,firebase" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center"><b>Cloud, DevOps &amp; AI</b></p>
-      <p align="center">
-        <img alt="Cloud and DevOps" src="https://skillicons.dev/icons?i=docker,aws,gcp,azure,githubactions,vercel" />
-      </p>
-      <p align="center">
-        <img alt="AI and ML" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img
+    width="100%"
+    alt="Tech Stack Neural Matrix"
+    src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/tech-matrix.svg"
+  />
+</p>
 
 ---
 
 ### Featured Projects
 
-| Project | Stack | Overview | Links |
-| :--- | :--- | :--- | :--- |
-| **DEVX** | `TypeScript` `Next.js` `AI` | No-code AI full-stack app builder | [Live](https://dev-x-ai.vercel.app/) • [App](https://github.com/Rahmansk22/Dev-X) • [Web](https://github.com/Rahmansk22/devx-website) |
-| **Dragon GPT** | `TypeScript` `LLM` | Streaming AI chat &amp; image generation | [Live](https://dragongpt.vercel.app/) • [FE](https://github.com/Rahmansk22/dragonai-frontend) • [BE](https://github.com/Rahmansk22/dragonai-backend) |
-| **Aura Cart** | `Java` `TypeScript` | Full-stack e-commerce architecture | [Live](https://aura-cart.vercel.app/) • [FE](https://github.com/Rahmansk22/Ecom-Frontend) • [BE](https://github.com/Rahmansk22/Ecom-backend) |
-| **College Chatbot** | `Python` `NLP` | AI campus assistant for student queries | [Live](https://college-chat-bot-phi.vercel.app) • [Repo](https://github.com/Rahmansk22/College-ChatBot) |
-| **Wexo Fullstack** | `TypeScript` | Full-stack SaaS web application | [Live](https://wexo-fullstack.vercel.app) • [Repo](https://github.com/Rahmansk22/wexo-fullstack) |
-| **Real-Time Chat** | `JavaScript` `WebSockets` | Live messaging server &amp; client | [Live](https://chat-frontend-eosin-six.vercel.app) • [FE](https://github.com/Rahmansk22/chat-frontend) • [BE](https://github.com/Rahmansk22/chat-backend) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p><b>01 // DEVX</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
+      <p>No-code AI full-stack app builder with automated codegen &amp; deployment.</p>
+      <p><code>TypeScript</code> <code>Next.js</code> <code>AI</code></p>
+      <p>
+        <a href="https://dev-x-ai.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
+        <a href="https://github.com/Rahmansk22/Dev-X"><img alt="App Repo" src="https://img.shields.io/badge/APP_REPO-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+        <a href="https://github.com/Rahmansk22/devx-website"><img alt="Web Repo" src="https://img.shields.io/badge/WEB_REPO-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><b>02 // DRAGON GPT</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
+      <p>Streaming LLM chat &amp; image generation platform with multi-user sessions.</p>
+      <p><code>TypeScript</code> <code>LLM</code> <code>Streaming</code></p>
+      <p>
+        <a href="https://dragongpt.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
+        <a href="https://github.com/Rahmansk22/dragonai-frontend"><img alt="Frontend" src="https://img.shields.io/badge/FRONTEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+        <a href="https://github.com/Rahmansk22/dragonai-backend"><img alt="Backend" src="https://img.shields.io/badge/BACKEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><b>03 // AURA CART</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
+      <p>Full-stack e-commerce architecture with decoupled Java API &amp; TypeScript UI.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>TypeScript</code></p>
+      <p>
+        <a href="https://aura-cart.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
+        <a href="https://github.com/Rahmansk22/Ecom-Frontend"><img alt="Frontend" src="https://img.shields.io/badge/FRONTEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+        <a href="https://github.com/Rahmansk22/Ecom-backend"><img alt="Backend" src="https://img.shields.io/badge/BACKEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><b>04 // COLLEGE CHATBOT</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
+      <p>NLP-powered campus assistant for real-time student &amp; academic queries.</p>
+      <p><code>Python</code> <code>NLP</code> <code>AI</code></p>
+      <p>
+        <a href="https://college-chat-bot-phi.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
+        <a href="https://github.com/Rahmansk22/College-ChatBot"><img alt="Source" src="https://img.shields.io/badge/SOURCE-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><b>05 // WEXO FULLSTACK</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
+      <p>End-to-end TypeScript SaaS web application built for modern workflows.</p>
+      <p><code>TypeScript</code> <code>Full-Stack</code> <code>SaaS</code></p>
+      <p>
+        <a href="https://wexo-fullstack.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
+        <a href="https://github.com/Rahmansk22/wexo-fullstack"><img alt="Source" src="https://img.shields.io/badge/SOURCE-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><b>06 // REAL-TIME CHAT</b> &nbsp;<img alt="Live" src="https://img.shields.io/badge/LIVE-00F7FF?style=flat-square" /></p>
+      <p>Low-latency WebSocket messaging platform with separate client &amp; server.</p>
+      <p><code>JavaScript</code> <code>WebSockets</code> <code>Node.js</code></p>
+      <p>
+        <a href="https://chat-frontend-eosin-six.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-0B1120?style=flat-square&logo=vercel&logoColor=00F7FF" /></a>
+        <a href="https://github.com/Rahmansk22/chat-frontend"><img alt="Frontend" src="https://img.shields.io/badge/FRONTEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+        <a href="https://github.com/Rahmansk22/chat-backend"><img alt="Backend" src="https://img.shields.io/badge/BACKEND-0B1120?style=flat-square&logo=github&logoColor=A78BFA" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
