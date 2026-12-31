@@ -30,6 +30,10 @@
 
 ### About Me
 
+<table width="100%">
+  <tr>
+    <td valign="middle">
+
 ```yaml
 developer:
   name: Shaik Abdul Rahman
@@ -39,6 +43,17 @@ developer:
   core_stack: [Java, Spring Boot, TypeScript, React, Next.js, Python]
   focus: Scalable APIs, Full-Stack Products & AI Applications
 ```
+
+</td>
+    <td width="210" align="center" valign="middle">
+      <img
+        width="190"
+        alt="Shaik Abdul Rahman"
+        src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/portrait.jpg"
+      />
+    </td>
+  </tr>
+</table>
 
 ---
 
