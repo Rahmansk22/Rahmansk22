@@ -18,11 +18,13 @@
 </p>
 
 <p align="center">
-  <a href="#readme"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=00F7FF" /></a>
-  <a href="#readme"><img alt="Email" src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=00F7FF" /></a>
-  <a href="#readme"><img alt="Repositories" src="https://img.shields.io/badge/29_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=00F7FF" /></a>
+  <a href="#readme"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=00F7FF" /></a>&nbsp;
+  <a href="#readme"><img alt="Email" src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=00F7FF" /></a>&nbsp;
+  <a href="#readme"><img alt="Repositories" src="https://img.shields.io/badge/29_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=00F7FF" /></a>&nbsp;
   <a href="#readme"><img alt="Profile Views" src="https://komarev.com/ghpvc/?username=Rahmansk22&color=7B2FF7&style=for-the-badge&label=VIEWS" /></a>
 </p>
+
+<br/>
 
 ---
 
@@ -43,6 +45,8 @@ I design and ship scalable backend APIs with **Java & Spring Boot**, type-safe w
 
 <br clear="right" />
 
+<br/>
+
 ---
 
 ### Tech Stack
@@ -56,18 +60,22 @@ I design and ship scalable backend APIs with **Java & Spring Boot**, type-safe w
 | **Data &amp; Cloud** | <a href="#readme"><img alt="Data and Cloud" height="36" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,aws" /></a> |
 | **AI / ML** | <a href="#readme"><img alt="AI and ML" height="36" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" /></a> |
 
+<br/>
+
 ---
 
 ### Featured Projects
 
 | Project | Summary | Links |
 | :--- | :--- | :--- |
-| **DEVX**<br/><sub>`TypeScript · Next.js · AI`</sub> | No-code AI app builder generating full-stack frontends, APIs, and database schemas with automated validation. | [Live Demo](https://dev-x-ai.vercel.app/)<br/>[App](https://github.com/Rahmansk22/Dev-X) · [Web](https://github.com/Rahmansk22/devx-website) |
-| **Dragon GPT**<br/><sub>`TypeScript · LLM · Streaming`</sub> | Low-latency AI assistant supporting real-time streaming chat, image generation, and multi-user sessions. | [Live Demo](https://dragongpt.vercel.app/)<br/>[Frontend](https://github.com/Rahmansk22/dragonai-frontend) · [Backend](https://github.com/Rahmansk22/dragonai-backend) |
-| **Aura Cart**<br/><sub>`Java · Spring Boot · TypeScript`</sub> | Full-stack e-commerce platform with a decoupled Spring Boot REST API and modern TypeScript storefront. | [Live Demo](https://aura-cart.vercel.app/)<br/>[Frontend](https://github.com/Rahmansk22/Ecom-Frontend) · [Backend](https://github.com/Rahmansk22/Ecom-backend) |
-| **College Chatbot**<br/><sub>`Python · NLP · AI`</sub> | Conversational campus assistant delivering instant answers for student and academic portal queries. | [Live Demo](https://college-chat-bot-phi.vercel.app/)<br/>[Repository](https://github.com/Rahmansk22/College-ChatBot) |
-| **Wexo Fullstack**<br/><sub>`TypeScript · Full-Stack · SaaS`</sub> | End-to-end TypeScript SaaS web application engineered for scalable modern workflows. | [Live Demo](https://wexo-fullstack.vercel.app/)<br/>[Repository](https://github.com/Rahmansk22/wexo-fullstack) |
-| **Real-Time Chat**<br/><sub>`JavaScript · WebSockets · Node.js`</sub> | Low-latency bidirectional WebSocket messaging platform with separate client and server services. | [Live Demo](https://chat-frontend-eosin-six.vercel.app/)<br/>[Frontend](https://github.com/Rahmansk22/chat-frontend) · [Backend](https://github.com/Rahmansk22/chat-backend) |
+| **DEVX**<br/><sub>`TypeScript · Next.js · AI`</sub> | No-code AI app builder generating full-stack frontends, APIs, and database schemas with automated validation. | <a href="https://dev-x-ai.vercel.app/"><img alt="DEVX Live Demo" src="https://img.shields.io/badge/Live_Demo-7B2FF7?style=flat-square&logo=vercel&logoColor=FFFFFF" /></a><br/><a href="https://github.com/Rahmansk22/Dev-X"><img alt="DEVX App Repository" src="https://img.shields.io/badge/App-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a>&nbsp;<a href="https://github.com/Rahmansk22/devx-website"><img alt="DEVX Web Repository" src="https://img.shields.io/badge/Web-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a> |
+| **Dragon GPT**<br/><sub>`TypeScript · LLM · Streaming`</sub> | Low-latency AI assistant supporting real-time streaming chat, image generation, and multi-user sessions. | <a href="https://dragongpt.vercel.app/"><img alt="Dragon GPT Live Demo" src="https://img.shields.io/badge/Live_Demo-7B2FF7?style=flat-square&logo=vercel&logoColor=FFFFFF" /></a><br/><a href="https://github.com/Rahmansk22/dragonai-frontend"><img alt="Dragon GPT Frontend Repository" src="https://img.shields.io/badge/Frontend-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a>&nbsp;<a href="https://github.com/Rahmansk22/dragonai-backend"><img alt="Dragon GPT Backend Repository" src="https://img.shields.io/badge/Backend-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a> |
+| **Aura Cart**<br/><sub>`Java · Spring Boot · TypeScript`</sub> | Full-stack e-commerce platform with a decoupled Spring Boot REST API and modern TypeScript storefront. | <a href="https://aura-cart.vercel.app/"><img alt="Aura Cart Live Demo" src="https://img.shields.io/badge/Live_Demo-7B2FF7?style=flat-square&logo=vercel&logoColor=FFFFFF" /></a><br/><a href="https://github.com/Rahmansk22/Ecom-Frontend"><img alt="Aura Cart Frontend Repository" src="https://img.shields.io/badge/Frontend-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a>&nbsp;<a href="https://github.com/Rahmansk22/Ecom-backend"><img alt="Aura Cart Backend Repository" src="https://img.shields.io/badge/Backend-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a> |
+| **College Chatbot**<br/><sub>`Python · NLP · AI`</sub> | Conversational campus assistant delivering instant answers for student and academic portal queries. | <a href="https://college-chat-bot-phi.vercel.app/"><img alt="College Chatbot Live Demo" src="https://img.shields.io/badge/Live_Demo-7B2FF7?style=flat-square&logo=vercel&logoColor=FFFFFF" /></a><br/><a href="https://github.com/Rahmansk22/College-ChatBot"><img alt="College Chatbot Repository" src="https://img.shields.io/badge/Repository-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a> |
+| **Wexo Fullstack**<br/><sub>`TypeScript · Full-Stack · SaaS`</sub> | End-to-end TypeScript SaaS web application engineered for scalable modern workflows. | <a href="https://wexo-fullstack.vercel.app/"><img alt="Wexo Fullstack Live Demo" src="https://img.shields.io/badge/Live_Demo-7B2FF7?style=flat-square&logo=vercel&logoColor=FFFFFF" /></a><br/><a href="https://github.com/Rahmansk22/wexo-fullstack"><img alt="Wexo Fullstack Repository" src="https://img.shields.io/badge/Repository-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a> |
+| **Real-Time Chat**<br/><sub>`JavaScript · WebSockets · Node.js`</sub> | Low-latency bidirectional WebSocket messaging platform with separate client and server services. | <a href="https://chat-frontend-eosin-six.vercel.app/"><img alt="Real-Time Chat Live Demo" src="https://img.shields.io/badge/Live_Demo-7B2FF7?style=flat-square&logo=vercel&logoColor=FFFFFF" /></a><br/><a href="https://github.com/Rahmansk22/chat-frontend"><img alt="Real-Time Chat Frontend Repository" src="https://img.shields.io/badge/Frontend-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a>&nbsp;<a href="https://github.com/Rahmansk22/chat-backend"><img alt="Real-Time Chat Backend Repository" src="https://img.shields.io/badge/Backend-0F172A?style=flat-square&logo=github&logoColor=00F7FF" /></a> |
+
+<br/>
 
 ---
 
