@@ -47,12 +47,13 @@ I design and ship scalable backend APIs with **Java & Spring Boot**, type-safe w
 
 ### Tech Stack
 
-<p align="center">
-  <img alt="Languages and Backend" src="https://skillicons.dev/icons?i=java,spring,ts,js,python,nodejs,nestjs,fastapi,django" />
-</p>
-<p align="center">
-  <img alt="Frontend, Databases and Cloud" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,mysql,mongodb,redis,docker,aws" />
-</p>
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | <img alt="Languages" height="36" src="https://skillicons.dev/icons?i=java,ts,js,python,cpp" /> |
+| **Backend** | <img alt="Backend" height="36" src="https://skillicons.dev/icons?i=spring,nodejs,express,nestjs,fastapi,django" /> |
+| **Frontend** | <img alt="Frontend" height="36" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,vite" /> |
+| **Data &amp; Cloud** | <img alt="Data and Cloud" height="36" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,aws" /> |
+| **AI / ML** | <img alt="AI and ML" height="36" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" /> |
 
 ---
 
@@ -60,12 +61,12 @@ I design and ship scalable backend APIs with **Java & Spring Boot**, type-safe w
 
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **DEVX** | No-code AI full-stack app builder | `TypeScript` `Next.js` `AI` | [Live](https://dev-x-ai.vercel.app/) · [App](https://github.com/Rahmansk22/Dev-X) · [Web](https://github.com/Rahmansk22/devx-website) |
-| **Dragon GPT** | Streaming LLM chat &amp; image generation | `TypeScript` `LLM` | [Live](https://dragongpt.vercel.app/) · [FE](https://github.com/Rahmansk22/dragonai-frontend) · [BE](https://github.com/Rahmansk22/dragonai-backend) |
-| **Aura Cart** | Full-stack e-commerce platform | `Java` `Spring Boot` `TypeScript` | [Live](https://aura-cart.vercel.app/) · [FE](https://github.com/Rahmansk22/Ecom-Frontend) · [BE](https://github.com/Rahmansk22/Ecom-backend) |
-| **College Chatbot** | NLP-powered campus assistant | `Python` `NLP` | [Live](https://college-chat-bot-phi.vercel.app) · [Code](https://github.com/Rahmansk22/College-ChatBot) |
-| **Wexo Fullstack** | End-to-end SaaS web application | `TypeScript` `SaaS` | [Live](https://wexo-fullstack.vercel.app) · [Code](https://github.com/Rahmansk22/wexo-fullstack) |
-| **Real-Time Chat** | Low-latency WebSocket messaging app | `JavaScript` `WebSockets` | [Live](https://chat-frontend-eosin-six.vercel.app) · [FE](https://github.com/Rahmansk22/chat-frontend) · [BE](https://github.com/Rahmansk22/chat-backend) |
+| **DEVX** | No-code AI full-stack app builder | TypeScript · Next.js · AI | [Live](https://dev-x-ai.vercel.app/) · [App](https://github.com/Rahmansk22/Dev-X) · [Web](https://github.com/Rahmansk22/devx-website) |
+| **Dragon GPT** | Streaming LLM chat &amp; image generation | TypeScript · LLM | [Live](https://dragongpt.vercel.app/) · [Frontend](https://github.com/Rahmansk22/dragonai-frontend) · [Backend](https://github.com/Rahmansk22/dragonai-backend) |
+| **Aura Cart** | Full-stack e-commerce platform | Java · Spring Boot · TypeScript | [Live](https://aura-cart.vercel.app/) · [Frontend](https://github.com/Rahmansk22/Ecom-Frontend) · [Backend](https://github.com/Rahmansk22/Ecom-backend) |
+| **College Chatbot** | NLP-powered campus assistant | Python · NLP | [Live](https://college-chat-bot-phi.vercel.app) · [Source](https://github.com/Rahmansk22/College-ChatBot) |
+| **Wexo Fullstack** | End-to-end SaaS web application | TypeScript · SaaS | [Live](https://wexo-fullstack.vercel.app) · [Source](https://github.com/Rahmansk22/wexo-fullstack) |
+| **Real-Time Chat** | Low-latency WebSocket messaging app | JavaScript · WebSockets | [Live](https://chat-frontend-eosin-six.vercel.app) · [Frontend](https://github.com/Rahmansk22/chat-frontend) · [Backend](https://github.com/Rahmansk22/chat-backend) |
 
 ---
 
