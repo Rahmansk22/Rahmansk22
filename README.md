@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Shaik Abdul Rahman — Full-Stack, Mobile & AI Systems Engineer" src="./assets/bento-hero.svg" />
+  <img width="100%" alt="Shaik Abdul Rahman — Full-Stack, Mobile & AI Systems Engineer" src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/bento-hero.svg" />
 </p>
 
 <p align="center">
@@ -16,13 +16,13 @@
 </p>
 
 <p align="center">
-  <img width="100%" alt="" src="./assets/pulse-divider.svg" />
+  <img width="100%" alt="" src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/pulse-divider.svg" />
 </p>
 
 ### Architecture &amp; Stack
 
 <p align="center">
-  <img width="100%" alt="Technical Architecture Bento Grid" src="./assets/bento-stack.svg" />
+  <img width="100%" alt="Technical Architecture Bento Grid" src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/bento-stack.svg" />
 </p>
 
 ---
@@ -69,5 +69,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" alt="" src="./assets/pulse-divider.svg" />
+  <img width="100%" alt="" src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/pulse-divider.svg" />
 </p>
