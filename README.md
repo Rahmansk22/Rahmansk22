@@ -2,8 +2,8 @@
   <a href="#readme">
     <img
       width="100%"
-      alt="Shaik Abdul Rahman — Turning Wild Ideas Into Code"
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7B2FF7,100:00F7FF&height=200&section=header&text=Shaik%20Abdul%20Rahman&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Turning%20Wild%20Ideas%20Into%20Code&descAlignY=60&descSize=18"
+      alt="Shaik Abdul Rahman — Full-Stack, Mobile & AI Systems Engineer"
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7B2FF7,100:00F7FF&height=200&section=header&text=Shaik%20Abdul%20Rahman&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%2C%20Mobile%20%26%20AI%20Systems%20Engineer&descAlignY=60&descSize=18"
     />
   </a>
 </p>
@@ -12,7 +12,7 @@
   <a href="#readme">
     <img
       alt="Full-Stack, Mobile & AI Systems Engineer"
-      src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&weight=600&size=21&pause=1200&color=00F7FF&center=true&vCenter=true&width=780&lines=Full-Stack%2C+Mobile+%26+AI+Systems+Engineer;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+Python;Building+Production-Ready+Web+%26+AI+Products;Hyderabad%2C+India+%E2%80%A2+SAB+Digital+Technologies"
+      src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&weight=600&size=21&pause=1200&color=00F7FF&center=true&vCenter=true&width=780&lines=Full-Stack%2C+Mobile+%26+AI+Systems+Engineer;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+Python;Building+Production-Ready+Web+%26+AI+Products;Hyderabad%2C+India+%E2%80%A2+Software+Engineer"
     />
   </a>
 </p>
@@ -39,7 +39,7 @@
   />
 </a>
 
-I'm **Shaik Abdul Rahman**, a **Web & App Developer** at **SAB Digital Technologies** in Hyderabad, India, and a **B.Tech CSE (AI & ML)** graduate.
+I'm **Shaik Abdul Rahman**, a **Web & App Developer** based in Hyderabad, India, and a **B.Tech CSE (AI & ML)** graduate.
 
 I design and ship scalable backend APIs with **Java & Spring Boot**, type-safe web and mobile applications with **TypeScript, React & Next.js**, and applied AI products with **Python & PyTorch**.
 
