@@ -60,14 +60,14 @@ I design and ship scalable backend APIs with **Java & Spring Boot**, type-safe w
 
 ### Featured Projects
 
-| Project | Overview | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **DEVX** | No-code AI full-stack app builder | TypeScript · Next.js · AI | [Live](https://dev-x-ai.vercel.app/) · [App](https://github.com/Rahmansk22/Dev-X) · [Web](https://github.com/Rahmansk22/devx-website) |
-| **Dragon GPT** | Streaming LLM chat &amp; image generation | TypeScript · LLM | [Live](https://dragongpt.vercel.app/) · [Frontend](https://github.com/Rahmansk22/dragonai-frontend) · [Backend](https://github.com/Rahmansk22/dragonai-backend) |
-| **Aura Cart** | Full-stack e-commerce platform | Java · Spring Boot · TypeScript | [Live](https://aura-cart.vercel.app/) · [Frontend](https://github.com/Rahmansk22/Ecom-Frontend) · [Backend](https://github.com/Rahmansk22/Ecom-backend) |
-| **College Chatbot** | NLP-powered campus assistant | Python · NLP | [Live](https://college-chat-bot-phi.vercel.app) · [Source](https://github.com/Rahmansk22/College-ChatBot) |
-| **Wexo Fullstack** | End-to-end SaaS web application | TypeScript · SaaS | [Live](https://wexo-fullstack.vercel.app) · [Source](https://github.com/Rahmansk22/wexo-fullstack) |
-| **Real-Time Chat** | Low-latency WebSocket messaging app | JavaScript · WebSockets | [Live](https://chat-frontend-eosin-six.vercel.app) · [Frontend](https://github.com/Rahmansk22/chat-frontend) · [Backend](https://github.com/Rahmansk22/chat-backend) |
+| Project | Summary | Links |
+| :--- | :--- | :--- |
+| **DEVX**<br/><sub>`TypeScript · Next.js · AI`</sub> | No-code AI app builder generating full-stack frontends, APIs, and database schemas with automated validation. | [Live](https://dev-x-ai.vercel.app/) · [App](https://github.com/Rahmansk22/Dev-X) · [Web](https://github.com/Rahmansk22/devx-website) |
+| **Dragon GPT**<br/><sub>`TypeScript · LLM · Streaming`</sub> | Low-latency AI assistant supporting real-time streaming chat, image generation, and multi-user sessions. | [Live](https://dragongpt.vercel.app/) · [Frontend](https://github.com/Rahmansk22/dragonai-frontend) · [Backend](https://github.com/Rahmansk22/dragonai-backend) |
+| **Aura Cart**<br/><sub>`Java · Spring Boot · TypeScript`</sub> | Full-stack e-commerce platform with a decoupled Spring Boot REST API and modern TypeScript storefront. | [Live](https://aura-cart.vercel.app/) · [Frontend](https://github.com/Rahmansk22/Ecom-Frontend) · [Backend](https://github.com/Rahmansk22/Ecom-backend) |
+| **College Chatbot**<br/><sub>`Python · NLP · AI`</sub> | Conversational campus assistant delivering instant answers for student and academic portal queries. | [Live](https://college-chat-bot-phi.vercel.app) · [Source](https://github.com/Rahmansk22/College-ChatBot) |
+| **Wexo Fullstack**<br/><sub>`TypeScript · Full-Stack · SaaS`</sub> | End-to-end TypeScript SaaS web application engineered for scalable modern workflows. | [Live](https://wexo-fullstack.vercel.app) · [Source](https://github.com/Rahmansk22/wexo-fullstack) |
+| **Real-Time Chat**<br/><sub>`JavaScript · WebSockets · Node.js`</sub> | Low-latency bidirectional WebSocket messaging platform with separate client and server services. | [Live](https://chat-frontend-eosin-six.vercel.app) · [Frontend](https://github.com/Rahmansk22/chat-frontend) · [Backend](https://github.com/Rahmansk22/chat-backend) |
 
 ---
 
