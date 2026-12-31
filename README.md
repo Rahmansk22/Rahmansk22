@@ -117,7 +117,7 @@ developer:
   <img
     width="100%"
     alt="GitHub Telemetry and Language Distribution"
-    src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/github-telemetry.svg"
+    src="https://raw.githubusercontent.com/Rahmansk22/Rahmansk22/main/assets/github-telemetry.svg?v=2"
   />
 </p>
 
